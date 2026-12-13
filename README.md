@@ -33,23 +33,6 @@ Slides for the reading circle on **"Deep Learning with Differential Privacy"** (
 
 Notes marked **OKIMOCHI** in the slides give the intuition behind a result. They are not formal statements.
 
-## Prerequisites
-
-You only need basic probability: expectation, moment generating functions and tail bounds. Knowing how SGD trains a neural network also helps. The slides introduce all the differential privacy you need.
-
-## Repository Layout
-
-```
-.
-├── README.md
-├── slide.pdf            # compiled slides
-└── goto/
-    ├── main.typ         # slide source (Typst)
-    ├── algorithmic.typ  # local copy of the typst-algorithmic package (MIT)
-    ├── refs.bib         # bibliography
-    └── images/          # figures (datasets, architectures, results from the paper)
-```
-
 ## Building the Slides
 
 The slides are written in [Typst](https://typst.app/) with the [`slydst`](https://typst.app/universe/package/slydst) slide template. Typst downloads the package automatically the first time you compile.
